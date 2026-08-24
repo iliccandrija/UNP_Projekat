@@ -66,7 +66,3 @@ Pored same analize i treniranja modela, napravili smo i produkcioniju verziju ce
 **https://github.com/veljako/Airflow-Tutorial**
 
 Tamo se nalazi kompletno uputstvo za pokretanje (Docker/Docker Compose), definisan DAG koji svakog dana redom pokreće treniranje preprocesora, treniranje XGBoost modela i evaluaciju, kao i FastAPI servis za serviranje predikcija i Streamlit aplikacija za pregled rezultata i unos parametara nekretnine. Sve je detaljno opisano u README-u tog repozitorijuma, uključujući i objašnjenje šta je Airflow i zašto smo ga uopšte koristili.
-
-## Autori
-
-Projekat je rađen timski u okviru predmeta Uvod u nauku o podacima.
