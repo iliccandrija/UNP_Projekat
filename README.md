@@ -4,6 +4,8 @@ Ovaj projekat je rađen u okviru predmeta **Uvod u nauku o podacima**, a cilj na
 
 U pitanju je klasičan problem nadgledanog učenja sa kontinuiranom ciljnom promenljivom (regresija), a sve finalne metrike (RMSE, MAE, R²) računali smo isključivo na test skupu, dakle na podacima koje model nikada nije video **ni tokom čišćenja ni tokom treniranja**.
 
+> Svi detalji projekta - kompletna dokumentacija, obrazloženja odluka i dodatne analize - nalaze se u fajlu **`Projekat konacno.pdf`**.
+
 ## Kako je organizovan projekat
 
 Sveske su podeljene po fazama rada, ovim redosledom:
